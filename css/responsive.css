@@ -1,0 +1,44 @@
+
+@media screen  and (max-width: 1024px) {
+    .container{
+        width: 95%;
+    }
+    .content{
+        padding: 30px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .container{
+        width: 100%;
+    }
+    #searchbox{
+        display: none;
+    }
+    .menu{
+        display: none;
+    }
+    .all_content_wrapper{
+        flex-flow: column nowrap;
+    }
+    .content_wrapper{
+        margin-bottom: 20px;
+    }
+    .content{
+        padding: 80px;
+    }
+    #feedback_form{
+        width: 75%;
+        margin: auto auto;
+    }
+    .footer{
+        display: flex;
+        flex-flow: column nowrap;
+        align-items: center;
+    }
+}
+@media screen and (max-width: 480px) {
+    .content{
+        padding: 20px;
+    }
+
+}

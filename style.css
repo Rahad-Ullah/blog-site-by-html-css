@@ -1,0 +1,345 @@
+*{margin: 0; padding: 0;}
+body{
+    font-family: 'Baloo Bhaina 2', cursive;
+    font-size: 120%;
+    color: #333333;
+    background-color: #f5f5f5;
+    transition: all ease 0.5s;
+    -webkit-transition: all ease 0.5s;
+}
+body, html{
+    height: 100%;
+}
+img{
+    max-width: 100%;
+}
+a{
+    text-decoration: none;
+    color: #333333;
+}
+a:hover{
+    text-decoration: underline;
+    color: #FFC653;
+}
+button{
+    width: 100px;
+    height: 40px;
+    margin: 5px;
+    color: white;
+    background-image: linear-gradient(to bottom, #f7b125, #eea718,#d38e04);
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+    font-family: 'Baloo Bhaina 2', cursive;
+    font-size:medium;
+}
+button:hover{
+    background: #ffb31a;
+    color: #000;
+}
+.unfilled_btn{
+    background: white;
+    border: solid #ffb31a 1px;
+    color: #ffb31a;
+}
+.unfilled_btn:hover{
+    background: #ffb31a;
+    color: black;
+    border: none;
+}
+h1, h2, h3, h4, h5, h6{
+    font-weight: normal;
+    margin: 5px 0;
+    color: #000000;
+}
+p{
+    line-height: 150%;
+    margin-bottom: 0.5em;
+    text-align: justify;
+}
+.container_full{
+    width: 100%;
+    height: auto;
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+    display: block;
+}
+.contbg{
+    background-color: white;
+    padding: 30px;
+    border: solid #dddd 1px;
+    border-radius: 3px;
+}
+
+.fix{overflow: hidden;}
+.aligncenter{
+    margin: 0 auto;
+    display: block;
+}
+.floatleft{
+    float: left;
+}
+.floatright{
+    float: right;
+}
+/*-------------Typography-------------*/
+
+.menu{
+    background-color: #000;
+    height: 45px;
+    z-index: 10;
+}
+.menu ul{
+    display: flex;
+    flex-flow: row nowrap;
+}
+.menu ul li{
+    list-style-type: none;
+    position: relative;
+    background-color: #000000;
+    height: 43px;
+}
+.menu ul li:hover{
+    border-bottom: 2px solid white;
+}
+.menu ul li a{
+    text-decoration: none;
+    padding: 5px 20px;
+    display: block;
+    color: #c4c4c4;
+    font-family: 'Oswald', sans-serif;
+    transition: all 0.4s;
+}
+.menu ul li a:hover{
+    color: white;
+}
+.menu ul li ul{
+    display: flex;
+    flex-flow: column nowrap;
+    position: absolute;
+    display: none;
+}
+.menu ul li:hover ul{
+    display: flex;
+    top: 45px;
+}
+.menu ul li ul li{
+    width: 150px;
+    position: relative;
+}
+.menu ul li ul li ul{
+    position: absolute;
+    left: -9999999px;
+}
+.menu ul li ul li:hover ul{
+    top: 0px;
+    left: 150px;
+}
+
+.under_header{
+    background: url(image/header-laptop-stationery-yellow-background-header-laptop-stationery-yellow-background-online-education-227485945.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-flow: column nowrap;
+    height: 256px;
+    z-index: 1;
+}
+.menu2{
+    width: 100%;
+    height: 64px;
+    margin-top: 182px;
+    padding: 5px 0;
+    background: url(image/ggg.png) repeat;
+}
+.menu2 ul{
+    float: left;
+}
+.menu2 ul li{
+    list-style-type: none;
+    float: left;
+}
+.menu2 ul li a{
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+    color: #c4c4c4;
+    font-family: 'Oswald', sans-serif;
+    transition: all 0.4s;
+}
+.menu2 ul li a:hover{
+    color: white;
+}
+
+#searchbox {
+    float: right;
+    width: 15%;
+    border-radius: 26px;
+    border: 1px solid #ada9a9;
+    padding: 1% 6%;
+    margin: 1% 1%;
+    background-image: url(https://www.pngarea.com/pngm/109/1164446_searchicon-png-search-icon-png-download.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    outline: 0;
+    background-position: 12px;
+    background-size: 16px;
+  }
+  @media screen and (max-width: 600px) {
+    .topnav a, .topnav input[type=text] {
+      float: none;
+      display: block;
+      text-align: left;
+      width: 100%;
+      margin: 0;
+      padding: 14px;
+    }
+    .topnav input[type=text] {
+      border: 1px solid #ccc;
+    }
+  }
+/*-------Navbar End here------*/
+
+
+.all_content_wrapper{
+    margin: 20px 0;
+    padding: 10px 0;
+    padding-bottom: 10%;
+    overflow: hidden;
+    width: 100%;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content:space-between;
+}
+.content_wrapper{
+    flex-basis: 68%;
+}
+.content{
+    padding: 80px;
+}
+.content img{
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+}
+.sidebar_wrapper{
+    flex-basis: 30%;
+}
+.sidebar{
+    
+}
+.sidebar h2{
+    background-color: #FFC653;
+    padding: 0 5px;
+    border-radius: 3px;
+}
+.sidebar ul li{
+    list-style-type: none;
+    padding-left: 12px;
+}
+.sidebar ul li a{
+    text-decoration: none;
+}
+.sidebar ul li a:hover{
+    text-decoration: underline;
+    color: #FFC653;
+}
+#feedback_form{
+    width: 90%;
+    display: flex;
+    flex-flow: column nowrap;
+    margin: auto auto;
+}
+.sidebar input{
+    width: 95%;
+    height: 40px;
+    border: solid #D5D5D5 1.5px;
+    border-radius: 5px;
+    padding: 5px;
+    margin-bottom: 10px;
+    color: #929090;
+    font-family: 'Baloo Bhaina 2', cursive;
+    font-size:medium;
+}
+.sidebar textarea{
+    width: 95%;
+    border: solid #D5D5D5 1.5px;
+    border-radius: 5px;
+    padding: 5px;
+    margin-bottom: 5px;
+    color: #929090;
+    font-family: 'Baloo Bhaina 2', cursive;
+    font-size:medium;
+}
+.form_button{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+}
+
+.footer{
+    padding: 30px 10px;
+    text-align: center;
+    border-top: solid 1px #b1b1b1;
+    border-bottom: solid 1px #b1b1b1;
+    min-height: 200px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-evenly;
+}
+.footer h2{
+    font-weight: bold;
+    color: white;
+}
+.footer h3{
+    border-bottom: solid #858585 2px;
+    font-weight: bold;
+    padding: 0 40px;
+    color: #333333;
+}
+.footer p{
+    text-align: center;
+    color: white;
+    margin-top: 100px;
+}
+.footer > .footer_section{
+    margin: 20px;
+}
+.footer ul{
+    list-style-type: none;
+    color: whitesmoke;
+}
+.footer ul li a{
+    color: #858585;
+}
+.footer ul li a:hover{
+    color: #ffaa00;
+}
+
+#copyright{
+    height: 50px;
+}
+#copyright p{
+    padding: 10px;
+    margin: 0;
+    text-align: center;
+    font-size:smaller;
+}
+#footer_social{
+    float: right;
+    margin: 10px;
+    margin-right: 30px;
+}
+#footer_social i{
+    font-size: larger;
+    padding: 5px;
+    color: #bdbdbd;
+}
+#footer_social i:hover{
+    color: #FFC653;
+}
+#footer_social i:active{
+    color: #d38e04;
+}
